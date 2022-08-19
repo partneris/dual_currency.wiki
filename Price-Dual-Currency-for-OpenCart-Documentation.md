@@ -46,10 +46,12 @@ And set Auto Update Currency to: `No`
 **Now you can use the module!**
 
 
-### Storefront Screenshot
+### Admin Screenshot
 
 ![alt_text](https://partneris.lv/image/documentation/dual-price-currency/dual-price-admin.png)
 
+&nbsp;
+&nbsp; 
 
 [![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png "Buy This Extension by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
 &emsp;
