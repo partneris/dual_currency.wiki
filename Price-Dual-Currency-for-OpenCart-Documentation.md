@@ -1,3 +1,4 @@
+![alt_text](https://partneris.lv/image/data/partneris-logo/partneris-logo-320x73.png)
 ## Short Description
 
 This OpenCart extension will allow to show 2 currencies on any page - the store default currency and the alternate currency (in brackets), also on invoices and emails.
@@ -45,16 +46,14 @@ And set Auto Update Currency to: `No`
 **Now you can use the module!**
 
 
-### S Screenshot
+### Storefront Screenshot
 
+![alt_text](https://partneris.lv/image/documentation/dual-price-currency/dual-price-admin.png)
 
-### Update "Venipak" destination addresses
 
 [![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png "Buy This Extension by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
 &emsp;
 [![alt_text](https://partneris.lv/image/data/button/website-development-button.png "Website Development by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
 
-![alt_text](https://partneris.lv/image/data/partneris-logo/partneris-logo-icon-200px.png)
 
 
-<p>Check out <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>.</p>
