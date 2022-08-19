@@ -57,5 +57,4 @@ And set Auto Update Currency to: `No`
 ![alt_text](https://partneris.lv/image/data/partneris-logo/partneris-logo-icon-200px.png)
 
 
-<a href="https://www.freecodecamp.org/" target="_blank">freeCodeCamp</a>
-<a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>
+<p>Check out <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>.</p>
