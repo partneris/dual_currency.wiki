@@ -50,10 +50,11 @@ And set Auto Update Currency to: `No`
 
 ### Update "Venipak" destination addresses
 
-[![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png)](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
-![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png)
+[![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png "Buy This Extension by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
+&emsp;
+[![alt_text](https://partneris.lv/image/data/button/website-development-button.png "Website Development by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
 
 ![alt_text](https://partneris.lv/image/data/partneris-logo/partneris-logo-icon-200px.png)
 
-
+<a href="https://www.WordPress.com" target="_blank">WordPress Homepage</a>
 
