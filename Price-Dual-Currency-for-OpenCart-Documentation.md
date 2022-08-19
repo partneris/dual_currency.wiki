@@ -53,9 +53,11 @@ And set Auto Update Currency to: `No`
 &nbsp;
 &nbsp; 
 
-[![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button.png "Buy This Extension by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
+[![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button1.png "Buy This Extension by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
 &emsp;
-[![alt_text](https://partneris.lv/image/data/button/website-development-button.png "Website Development by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
+[![alt_text](https://partneris.lv/image/data/button/website-development-button1.png "Website Development by Partneris")](https://partneris.lv/price-dual-currency-display-extension-for-opencart)
+
+ <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">freeCodeCamp</a>
 
 
 
