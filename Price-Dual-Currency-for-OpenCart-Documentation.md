@@ -55,5 +55,5 @@ And set Auto Update Currency to: `No`
 
 [![alt_text](https://partneris.lv/image/data/button/buy-this-extension-button1.png "Buy This Extension by Partneris")](https://partneris.net/price-dual-currency-display-extension-for-opencart)
 &emsp;
-[![alt_text](https://partneris.lv/image/data/button/website-development-button1.png "Website Development by Partneris")](https://partneris.net/)
+[![alt_text](https://partneris.lv/image/data/button/website-development-button2.png "Website Development by Partneris")](https://partneris.net/)
 
